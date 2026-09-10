@@ -10,7 +10,7 @@
 		{ name: 'Unilever', file: 'Unilever-Logo.png', url: 'https://www.unilever.com/' },
 		{ name: 'Wesco', file: 'wesco-brandpreferred.png', url: 'https://www.wesco.com/us/en.html' },
 		{ name: 'Kraft-Heinz', file: 'heinz logo.png', url: 'https://www.kraftheinz.com/' },
-		{ name: 'Quimica Estrela', file: 'Estrela_600x600.png', url: 'https://quimicaestrela.com.br/' },
+		{ name: 'P10 Records', url: 'https://p10records.com.br/' },
 		{ name: 'Namastex', file: 'nmstxvectorwhite.svg', url: 'https://namastex.ai/' },
 		{ name: 'CSM Media', url: 'https://www.instagram.com/csm.digital/' }
 	];
